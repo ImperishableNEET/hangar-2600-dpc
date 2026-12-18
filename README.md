@@ -1,5 +1,16 @@
 # Hangar 2600 DPC
 
+**This edition has moved to [Hangar 2600](https://github.com/ImperishableNEET/hangar-2600).**
+
+[Play DPC](https://imperishableneet.github.io/hangar-2600/?edition=dpc) · [Latest release](https://github.com/ImperishableNEET/hangar-2600/releases/latest) · [Current source and instructions](https://github.com/ImperishableNEET/hangar-2600/tree/main/src/dpc)
+
+This repository preserves earlier releases and development history. Please file issues in the [unified repository](https://github.com/ImperishableNEET/hangar-2600/issues).
+
+---
+
+## Archived documentation
+
+
 **Hangar editions**  [Stock](https://github.com/ImperishableNEET/hangar-2600) &middot; **DPC (1984 hardware)** &middot; [FX (ARM)](https://github.com/ImperishableNEET/hangar-2600-fx)
 
 An experimental Doom E1M1 demake for an unmodified NTSC Atari 2600 with a 10 KiB DPC cartridge.
